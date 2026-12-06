@@ -127,8 +127,8 @@ See [examples/node/](examples/node/) for all services.
 ### Image Processing
 | Endpoint | Description | Price |
 |----------|-------------|-------|
-| `remove-background` | Remove background, transparent PNG (BiRefNet) | 44 sats |
-| `upscale-image` | Upscale 2x/4x with Real-ESRGAN | 5 sats |
+| `remove-background` | Remove background, transparent PNG (BiRefNet) | 18 / 47 / 90 sats by photo size (up to 4.2 / 12.6 / 25 MP) |
+| `upscale-image` | Upscale 2x/4x with Kandinsky Image SR 2.0 | 60 sats |
 | `restore-face` | Restore blurry/damaged faces (CodeFormer) | 25 sats |
 | `colorize-image` | Colorize B&W photos (DDColor) | 5 sats |
 | `deblur-image` | Remove camera-shake blur (NAFNet) | 110 sats |
@@ -136,7 +136,7 @@ See [examples/node/](examples/node/) for all services.
 | `detect-objects` | Detect objects with bounding boxes | 5 sats |
 | `render-card` | Typographic title card (PNG/JPEG), deterministic layout | 5 sats |
 | `remove-object` | Remove objects by description — no mask | 130 sats |
-| `edit-image` | AI image editing | 200-450 sats |
+| `edit-image` | AI image editing | 200 sats |
 
 ### Vision & Documents
 | Endpoint | Description | Price |

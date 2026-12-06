@@ -142,8 +142,8 @@ See [examples/node/](examples/node/) for all services.
 | Endpoint | Description | Price |
 |----------|-------------|-------|
 | `analyze-image` | Describe image content | 21 sats |
-| `extract-document` | OCR (PDF/image to text) | 10 sats/page |
-| `extract-receipt` | Receipt to structured JSON | 25 sats/page |
+| `extract-document` | OCR (PDF/image to text) | 4 sats/page |
+| `extract-receipt` | Receipt to structured JSON | 4 sats/page |
 | `convert-file` | Convert between 200+ formats | 100 sats |
 | `merge-pdfs` | Merge PDFs into one | 100 sats |
 | `convert-html-to-pdf` | HTML/Markdown to PDF | 50 sats |
@@ -154,7 +154,7 @@ See [examples/node/](examples/node/) for all services.
 | `send-email` | Send email to any address | 200 sats |
 | `send-sms` | SMS worldwide | varies |
 | `place-call` | Automated phone call | varies |
-| `ai-call` | AI voice agent call (async) | from ~200 sats/min |
+| `ai-call` | AI voice agent call (async) | per minute, varies by destination |
 
 **Free endpoints** (no payment required):
 - `GET /api/l402/models` — list all models and pricing

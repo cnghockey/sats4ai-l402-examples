@@ -101,7 +101,7 @@ See [examples/node/](examples/node/) for all services.
 ### AI Generation
 | Endpoint | Description | Price |
 |----------|-------------|-------|
-| `generate-image` | Image from text prompt | 100-200 sats |
+| `generate-image` | Image from text prompt | 100-1,200 sats (by model) |
 | `generate-text` | AI chat / text completion (text only) | ~15-1000 chars/sat (by tier) |
 | `generate-video` | Video from text (async) | 250-400 sats/sec (768p 250 / 2K 400) |
 | `animate-image` | Video from image (async) | 250-400 sats/sec (768p 250 / 2K 400) |
@@ -119,7 +119,7 @@ See [examples/node/](examples/node/) for all services.
 ### Audio & Speech
 | Endpoint | Description | Price |
 |----------|-------------|-------|
-| `text-to-speech` | Text to audio (602+ languages, 3 tiers) | OmniVoice ~88 chars/sat, Inworld ~13 chars/sat, Minimax ~4 chars/sat |
+| `text-to-speech` | Text to audio (602+ languages, 3 tiers) | OmniVoice ~106 chars/sat, Inworld ~16 chars/sat, Minimax ~5 chars/sat |
 | `transcribe-audio` | Audio to text (async) | 10 sats/min |
 | `clone-voice` | Clone voice from audio | 7,500 sats |
 | `epub-audiobook` | Book to audiobook (async) | 500+ sats |

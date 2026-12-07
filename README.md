@@ -102,7 +102,7 @@ See [examples/node/](examples/node/) for all services.
 | Endpoint | Description | Price |
 |----------|-------------|-------|
 | `generate-image` | Image from text prompt | 100-200 sats |
-| `generate-text` | AI chat / text completion | ~10-1000 chars/sat (by tier) |
+| `generate-text` | AI chat / text completion (text only) | ~15-1000 chars/sat (by tier) |
 | `generate-video` | Video from text (async) | 250-400 sats/sec (768p 250 / 2K 400) |
 | `animate-image` | Video from image (async) | 250-400 sats/sec (768p 250 / 2K 400) |
 | `generate-music` | Music with AI vocals, or an instrumental (structure tags, no words) | 5 sats/sec (75-1,500; 15-300s) |

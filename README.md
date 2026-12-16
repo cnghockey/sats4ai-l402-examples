@@ -102,16 +102,16 @@ See [examples/node/](examples/node/) for all services.
 | Endpoint | Description | Price |
 |----------|-------------|-------|
 | `generate-image` | Image from text prompt | 100-1,200 sats (by model) |
-| `generate-text` | AI chat / text completion (text only) | ~15-1000 chars/sat (by tier) |
+| `generate-text` | AI chat / text completion (text only) | ~15-680 chars/sat (by tier) |
 | `generate-video` | Video from text (async) | 250-400 sats/sec (768p 250 / 2K 400) |
 | `animate-image` | Video from image (async) | 250-400 sats/sec (768p 250 / 2K 400) |
 | `generate-music` | Music with AI vocals, or an instrumental (structure tags, no words) | 5 sats/sec (75-1,500; 15-300s) |
 | `generate-3d-model` | Photo to 3D GLB (async) | 1,600 sats |
-| `translate-text` | Translate (119 languages) | from 1 sat/1000 chars |
+| `translate-text` | Translate (119 languages) | ~680 chars/sat on the standard engine, min 1 sat |
 | `translate-epub` | Translate a whole EPUB into another language — EPUB in, EPUB out, markup intact (async) | per character on the target language's engine rate, min 50 sats |
 
 > **Translation price varies by language.** The target language picks the engine, so a language
-> served by a stronger model costs more than the standard 1 sat/1000 characters. `GET /api/languages`
+> served by a stronger model costs more than the standard engine. `GET /api/languages`
 > returns the exact price, the model and its measured chrF score for every language, and the 402
 > challenge always quotes the real amount before you pay.
 
@@ -119,7 +119,7 @@ See [examples/node/](examples/node/) for all services.
 ### Audio & Speech
 | Endpoint | Description | Price |
 |----------|-------------|-------|
-| `text-to-speech` | Text to audio (602+ languages, 3 tiers) | OmniVoice ~106 chars/sat, Inworld ~16 chars/sat, Minimax ~5 chars/sat |
+| `text-to-speech` | Text to audio (602+ languages, 3 tiers) | OmniVoice ~60 chars/sat, Inworld ~12 chars/sat, Minimax ~3 chars/sat |
 | `transcribe-audio` | Audio to text (async) | 10 sats/min |
 | `clone-voice` | Clone voice from audio | 7,500 sats |
 | `epub-audiobook` | Book to audiobook (async) | 500+ sats |

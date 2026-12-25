@@ -131,7 +131,6 @@ See [examples/node/](examples/node/) for all services.
 | `upscale-image` | Upscale 2x/4x with Kandinsky Image SR 2.0 | 60 sats |
 | `restore-face` | Restore blurry/damaged faces (CodeFormer) | 25 sats |
 | `colorize-image` | Colorize B&W photos (DDColor) | 5 sats |
-| `deblur-image` | Remove camera-shake blur (NAFNet) | 110 sats |
 | `detect-nsfw` | Classify image safety | 2 sats |
 | `detect-objects` | Detect objects with bounding boxes | 5 sats |
 | `render-card` | Typographic title card (PNG/JPEG), deterministic layout | 5 sats |

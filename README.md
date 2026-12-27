@@ -154,10 +154,12 @@ See [examples/node/](examples/node/) for all services.
 | `send-sms` | SMS worldwide | varies |
 | `place-call` | Automated phone call | varies |
 | `ai-call` | AI voice agent call (async) | per minute, varies by destination |
+| `shurikenobi-setup` | [ShurikenObi](https://sats4ai.com/shurikenobi), a duress alert for people who hold bitcoin. Set it up once. Later, one web request makes us call and text the contacts you chose. Not an emergency service | prepaid per alert, varies by the country of each contact |
 
 **Free endpoints** (no payment required):
 - `GET /api/l402/models` — list all models and pricing
 - `GET /api/l402/job-status?requestId=...&jobType=...` — poll async jobs
+- `POST /api/shurikenobi/quote` — price of a ShurikenObi setup ([guide](https://sats4ai.com/shurikenobi/setup.md))
 
 ## Service Discovery
 
@@ -321,6 +323,7 @@ See the [MCP repo](https://github.com/cnghockey/sats4ai-mcp-server) for setup in
 - **MCP Server**: [github.com/cnghockey/sats4ai-mcp-server](https://github.com/cnghockey/sats4ai-mcp-server)
 - **Service Discovery**: [sats4ai.com/.well-known/l402-services](https://sats4ai.com/.well-known/l402-services)
 - **Semantic Search**: [sats4ai.com/api/discover](https://sats4ai.com/api/discover)
+- **ShurikenObi triggers** (buttons, sensors, a decoy wallet): [github.com/cnghockey/shurikenobi-triggers](https://github.com/cnghockey/shurikenobi-triggers)
 - **More from us**: [Wandless VR Video Player](https://github.com/cnghockey/wandless-vr-video-player) · [VLC for Android subtitle fix](https://github.com/cnghockey/vlc-android-subtitle-url-fix) · [Bestway Spa Relay](https://github.com/cnghockey/bestway-spa-relay) · [EvoStart Car Relay](https://github.com/cnghockey/evo-start-relay)
 
 ## Support / donate
